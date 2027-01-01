@@ -22,3 +22,15 @@ Daily LeetCode and Data Structures & Algorithms (DSA) problem solutions — prog
 - Graphs & Disjoint Set Union (DSU)
 - Dynamic Programming (DP)
 - Tries, Segment Trees & Fenwick Tree
+
+<!---LeetCode Topics Start-->
+# LeetCode Topics
+## Array
+|  |
+| ------- |
+| [0001-two-sum](https://github.com/sachinkumarsain282/leetcode-dsa-solutions/tree/master/0001-two-sum) |
+## Hash Table
+|  |
+| ------- |
+| [0001-two-sum](https://github.com/sachinkumarsain282/leetcode-dsa-solutions/tree/master/0001-two-sum) |
+<!---LeetCode Topics End-->
